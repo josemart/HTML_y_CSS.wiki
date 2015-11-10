@@ -1,6 +1,5 @@
 CSS básico
-```html
-selector {propiedad:valor}
+**selector {propiedad:valor}**
 ```css
 p {color : blue:}
 ```
