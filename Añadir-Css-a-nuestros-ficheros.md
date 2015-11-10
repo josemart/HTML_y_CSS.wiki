@@ -30,3 +30,19 @@ Hola Mundo
 </body>
 </html>
 ```css
+
+**3ª Forma**
+Uso correcto para incrustar CSS
+```css
+<!doctype html>
+<html>
+
+<head>
+<title>Page Title</title>
+<link rel="stylesheet" href="micss.css">
+</head>
+<body>
+Hola Mundo
+</body>
+</html>
+````css
