@@ -29,46 +29,58 @@ Se utiliza para formatear líneas de códigos de programación </code>
 <em>Da énfasis al texto comprendido dentro</em>
 ```
 
-**i**
+**i (texto en cursiva)**
 ```html
+<i>El texto comprendido entre estas marcas queda formateado en cursiva (la I corresponde al inglés ITALIC) </i>
 ```
 
 **ins**
 ```html
+<ins></ins>
 ```
 
 **kbd**
 ```html
+<kdb></kdb>
 ```
 
 **mark**
 ```html
+<mark></mark>
 ```
 
 **q**
 ```html
+<g></g>
 ```
 
 **samp**
 ```html
+<samp></samp>
 ```
 
 **small**
 ```html
+<small></small>
+
 ```
 
 **sub**
 ```html
+<sub></sub>
 ```
 
 **sup**
 ```html
+<sup></sup>
 ```
 
 **time**
 ```html
+<time></time>
 ```
 
 **var**
 ```html
+<var></var>
 ```
