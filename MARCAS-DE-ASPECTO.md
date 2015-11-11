@@ -1,5 +1,5 @@
 
-**b**
+**b.Negrita**
 ```html
 <b> Texto en negrita.El texto comprendido entre estas marcas queda formateado en negrita (la B corresponde al inglés BOLD)</b>
 ```
