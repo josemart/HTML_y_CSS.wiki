@@ -41,12 +41,12 @@ Se utiliza para formatear líneas de códigos de programación </code>
 
 **kbd**
 ```html
-<kdb> Poco utilizados. Indican cosas que el ordenador debería decir al usuario y viceversa, según un típico concepto de Unix</kdb>
+<kdb> Poco utilizado. Indican cosas que el ordenador debería decir al usuario y viceversa, según un típico concepto de Unix</kdb>
 ```
 
 **mark**
 ```html
-<mark></mark>
+<mark> Este elemento resalta un texto que tiene relevancia en una situación en particular o que ha sido mostrado en respuesta de la actividad del usuario</mark>
 ```
 
 **q**
@@ -61,7 +61,7 @@ Se utiliza para formatear líneas de códigos de programación </code>
 
 **small**
 ```html
-<small></small>
+<small>Previamente este elemento era utilizado con la intención de presentar cualquier texto con letra pequeña. La palabra clave referenciaba el tamaño del texto,independientemente de su significado. En HTML5, el nuevo propósito de <small> es presentar contenido al margen, como la llamada letra pequeña,como impresiones legales, descargos,declaración de derechos, etc.</small>
 
 ```
 
@@ -77,7 +77,10 @@ Se utiliza para formatear líneas de códigos de programación </code>
 
 **time**
 ```html
-<time></time>
+<time> Este elemento se utiliza para mostrar fecha y hora en formatos comprensibles por los usuarios y el navegador.
+El valor para los usuarios es ubicado entre las etiquetas mientras que el específico para programas y navegadores
+es incluido como el valor del atributo datetime. Un segundo atributo optativo llamado pubdate es usado para
+indicar que el valor de datetime es la fecha de publicación.</time>
 ```
 
 **var**
