@@ -41,7 +41,7 @@ Se utiliza para formatear líneas de códigos de programación </code>
 
 **kbd**
 ```html
-<kdb></kdb>
+<kdb> Poco utilizados. Indican cosas que el ordenador debería decir al usuario y viceversa, según un típico concepto de Unix</kdb>
 ```
 
 **mark**
@@ -56,7 +56,7 @@ Se utiliza para formatear líneas de códigos de programación </code>
 
 **samp**
 ```html
-<samp></samp>
+<samp> Poco utilizado. Indican cosas que el ordenador debería decir al usuario y viceversa, según un típico concepto de Unix</samp>
 ```
 
 **small**
