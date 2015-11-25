@@ -4,7 +4,7 @@ Property	                 Description
 
 border.	                (frontera). Establece todas las propiedades de borde en una declaración
 
-border-bottom.	        Sets all the bottom border properties in one declaration
+border-bottom.	        Establece todas las propiedades del borde inferior en una declaración
 
 border-bottom-color.	 Sets the color of the bottom border
 
