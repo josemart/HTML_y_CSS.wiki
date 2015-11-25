@@ -2,7 +2,7 @@ Todas las propiedades de bordes CSS
 
 Property	                 Description
 
-border.	                Sets all the border properties in one declaration
+border.	                (frontera). Establece todas las propiedades de borde en una declaración
 
 border-bottom.	        Sets all the bottom border properties in one declaration
 
