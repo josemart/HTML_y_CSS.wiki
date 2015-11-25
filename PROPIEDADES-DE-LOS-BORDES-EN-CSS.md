@@ -6,11 +6,11 @@ border.	                (frontera). Establece todas las propiedades de borde en 
 
 border-bottom.	        Establece todas las propiedades del borde inferior en una declaración
 
-border-bottom-color.	 Sets the color of the bottom border
+border-bottom-color.	 Establece el color del borde inferior
 
-border-bottom-style.	 Sets the style of the bottom border
+border-bottom-style.	 Establece el estilo del borde inferior.
 
-border-bottom-width.	 Sets the width of the bottom border
+border-bottom-width.	 Establece el ancho del borde inferior.
 
 border-color.	         Sets the color of the four borders
 
